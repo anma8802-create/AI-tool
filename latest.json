@@ -1,22 +1,22 @@
 {
-  "version": "1.4.3",
-  "release_name": "Storyboard_AI_Studio_Pro_v1.4.3",
-  "url": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.3/Storyboard_AI_Studio_Pro_v1.4.3.zip",
-  "installer": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.3/Storyboard_AI_Studio_Pro_v1.4.3.zip",
-  "download_url": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.3/Storyboard_AI_Studio_Pro_v1.4.3.zip",
+  "version": "1.4.4",
+  "release_name": "Storyboard_AI_Studio_Pro_v1.4.4",
+  "url": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.4/Storyboard_AI_Studio_Pro_v1.4.4.zip",
+  "installer": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.4/Storyboard_AI_Studio_Pro_v1.4.4.zip",
+  "download_url": "https://github.com/anma8802-create/AI-tool/releases/download/v1.4.4/Storyboard_AI_Studio_Pro_v1.4.4.zip",
   "fallback_urls": [
-    "https://github.com/namnguyen188-1/story-board-Ai/releases/download/v1.4.3/Storyboard_AI_Studio_Pro_v1.4.3.zip"
+    "https://github.com/namnguyen188-1/story-board-Ai/releases/download/v1.4.4/Storyboard_AI_Studio_Pro_v1.4.4.zip"
   ],
-  "bytes": 287849344,
-  "size_bytes": 287849344,
-  "sha256": "D67482A44F3E88C9068203003A8180C51EC0E93F0EAFFD949B00C7C2B85DC2A4",
+  "bytes": 287845554,
+  "size_bytes": 287845554,
+  "sha256": "5BFC29EF90F982DF36059251B04803D045B953C8E9C48041FF9F93A52947BCD1",
   "release_notes": [
-    "Sua triet de loi ChatGPT Web mo duoc trinh duyet nhung khong ket noi duoc tren may khac (tich hop pure-Python WebSocket CDP khong phu thuoc thu vien ngoai + --remote-allow-origins=*).",
-    "Bo sung websockets>=12.0 vao requirements.txt.",
-    "Bo toan bo duong dan cung o D:, mo Chrome truc tiep bang Popen on dinh tren moi may.",
+    "Chong trung lap tieu de YouTube: Go bo hoan toan viec ghi de tieu de mau co dinh trong seo_quality.py, bao toan 100% tieu de rieng theo tung tap phim.",
+    "Siet thoi luong trich xuat YouTube Shorts toi da <= 55 giay (shorts_extractor.py) de toi uu giu chan nguoi xem va Shorts Feed.",
+    "Tich hop pure-Python WebSocket CDP + --remote-allow-origins=* cho ChatGPT Web tren moi may.",
     "Bo sung day du FlowKit + Tro Ly AI Kich Ban Da Ngon Ngu & Kich ban dai 5-15 phut."
   ],
   "changelog": [
-    "v1.4.3 - 2026-11-28: Sua triet de loi ket noi ChatGPT Web CDP tren may khac."
+    "v1.4.4 - 2026-11-29: Chong trung tieu de YouTube gay bop view & siet thoi luong Shorts <= 55s."
   ]
 }
